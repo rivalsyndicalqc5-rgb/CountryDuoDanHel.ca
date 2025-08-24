@@ -1,0 +1,113 @@
+/* Importez une police de caractères qui va bien avec le thème country, comme 'Roboto Slab' */
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;700&display=swap');
+
+:root {
+    --couleur-principale: #A34E2F; /* Un brun terreux */
+    --couleur-secondaire: #E9DBC7; /* Un beige clair */
+    --couleur-accent: #D4AF37;    /* Un jaune doré pour l'accent */
+    --couleur-texte: #333333;
+}
+
+body {
+    font-family: 'Roboto Slab', serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--couleur-secondaire);
+    color: var(--couleur-texte);
+    line-height: 1.6;
+}
+
+.main-header {
+    background-color: var(--couleur-principale);
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+.main-header h1 {
+    font-size: 3em;
+    margin: 0;
+}
+
+.main-header p {
+    font-style: italic;
+    opacity: 0.9;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--couleur-accent);
+}
+
+.main-content {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.hero-section img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.about-section, .music-preview {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    margin-top: 2rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: var(--couleur-principale);
+    text-align: center;
+    border-bottom: 2px solid var(--couleur-principale);
+    padding-bottom: 0.5rem;
+}
+
+.button {
+    display: inline-block;
+    background-color: var(--couleur-accent);
+    color: var(--couleur-texte);
+    padding: 0.75rem 1.5rem;
+    text-decoration: none;
+    border-radius: 50px;
+    text-align: center;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: darken(var(--couleur-accent), 10%); /* Ceci est un concept CSS, vous devriez le remplacer par une couleur plus foncée */
+}
+
+.main-footer {
+    background-color: var(--couleur-principale);
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+
+.social-links a {
+    color: white;
+    margin: 0 0.5rem;
+    text-decoration: none;
+    font-size: 1.2em;
+}

@@ -1,0 +1,62 @@
+/* Styles pour le contenu des pages */
+.content {
+    padding: 2rem;
+    max-width: 900px;
+    margin: auto;
+}
+
+.content h1 {
+    color: #8B4513;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+/* Styles pour la page Musique */
+.music-player {
+    border: 1px solid #ccc;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    background-color: #fff;
+    text-align: center;
+}
+
+/* Styles pour la page Spectacles */
+.spectacles-list {
+    list-style: none;
+    padding: 0;
+}
+
+.spectacles-list li {
+    background-color: #fff;
+    border-left: 5px solid #8B4513;
+    padding: 1rem;
+    margin-bottom: 0.5rem;
+    border-radius: 5px;
+}
+
+/* Styles pour la page À Propos */
+.band-photo {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    display: block;
+    margin: 1.5rem auto;
+    border-radius: 10px;
+}
+
+/* Styles pour la page Contact */
+.contact-info {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+}
+
+.contact-info li {
+    margin-bottom: 1rem;
+}
+
+.contact-info a {
+    color: #8B4513;
+    text-decoration: none;
+}
